@@ -1,0 +1,5 @@
+# Local live strategy state and atomic writes
+/node/bot-state.json
+/node/bot-state.json.*.tmp
+.env
+.env.*
