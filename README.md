@@ -65,3 +65,9 @@ Stops and time exits are checked on polls. Quotes can gap, expire or disappear, 
 - **Fills.** Five completed round trips can provide the required 10 option fills. The bot never forces a trade to reach a quota. Monitor actual in-window fills, at least 80% tagged accepted orders and zero out-of-class fills on Predicted. The bind order is excluded. An accepted order or expiry alone contributes no fills.
 - **Scoring.** The race kit describes a 252-period annualization across five NYSE sessions and lower maximum drawdown as a tie-break. A Deribit-only window is signed on a 365-day UTC grid. The kit recommends a US-listed option fill for the NYSE grid. This bot deliberately supports only Deribit BTC and ETH options, so it cannot provide that US fill.
 - **Sandbox.** `main.ts` and `main.py` only copy the root `PREDICTED.json` to `/output/PREDICTED.json` offline with `env_secrets: false`. They never run the trading bot. The Python live starter is separate from this Node strategy.
+
+[![make.fun · predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/zxinwei929-source/predicted-options-racer/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/zxinwei929-source/predicted-options-racer/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+
+Built for the [make.fun bounty](https://make.fun/bounty/predicted-options-all-week-01).
